@@ -31,4 +31,4 @@ Frontend:-
 Angular
 
 Database:-
-MySQL
+MySQL,Maria DB
